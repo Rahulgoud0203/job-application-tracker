@@ -7,6 +7,7 @@ import AddJob from "./components/AddJob";
 import ViewJobsApplications from "./components/ViewJobsApplications";
 import EditJob from "./components/EditJob";
 import ProtectedRoute from "./components/ProtectedRoute";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import { useEffect } from "react";
 
@@ -62,6 +63,7 @@ function App() {
           </Routes>
         </div>
       </ThemeContext>
+      <SpeedInsights />
     </BrowserRouter>
   );
 }
